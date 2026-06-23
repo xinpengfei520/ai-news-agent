@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Daily News Agent</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">AI Daily News Agent</p>
+          <h1>大模型与产品更新</h1>
+        </div>
+      </header>
+
+      <section class="summary" aria-live="polite">
+        <div>
+          <span class="summary-label">时间窗口</span>
+          <strong>最近 24 小时</strong>
+        </div>
+        <div>
+          <span class="summary-label">覆盖公司</span>
+          <strong>OpenAI / Anthropic / Google DeepMind / Meta AI / DeepSeek</strong>
+        </div>
+        <div>
+          <span class="summary-label">刷新时间</span>
+          <strong id="refreshedAt">尚未刷新</strong>
+        </div>
+      </section>
+
+      <section class="status-strip" id="statusStrip" aria-label="来源状态"></section>
+
+      <section class="content">
+        <div class="section-head">
+          <h2>最新更新</h2>
+          <span id="itemCount">0 条</span>
+        </div>
+        <div id="message" class="message">正在检查来源...</div>
+        <div id="items" class="timeline" aria-label="新闻时间线"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
